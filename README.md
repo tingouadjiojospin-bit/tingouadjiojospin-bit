@@ -26,3 +26,7 @@ I'm looking for **junior Data Analyst, Data Scientist or Machine Learning roles 
 ## Course work
 
 My machine learning course assignments (data preprocessing, regression, classification, clustering, deep learning, model explainability and fairness) are in the [colab-git-assignment repositories](https://github.com/tingouadjiojospin-bit?tab=repositories&q=colab-git).
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jospin%20Ngouadjio-0A66C2?logo=linkedin)](https://www.linkedin.com/in/jospin-ngouadjio-06255618a)
