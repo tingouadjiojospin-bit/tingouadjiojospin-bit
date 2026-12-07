@@ -20,7 +20,7 @@ I'm looking for **junior Data Analyst, Data Scientist or Machine Learning roles 
 - **Languages:** Python, SQL
 - **Data analysis:** pandas, NumPy, SQLite, data cleaning, exploratory analysis
 - **Machine learning:** scikit-learn (classification, regression, clustering), model evaluation and cross-validation, SHAP, NLP (TF-IDF, topic modelling, transformers)
-- **Visualization and BI:** Power BI (DAX, data modelling), matplotlib, Plotly, Streamlit
+- **Visualization and BI:** Power BI (DAX, data modelling), Tableau, matplotlib, Plotly, Streamlit
 - **Engineering:** FastAPI, Docker, pytest, GitHub Actions, Git, Google Colab
 
 ## Course work
